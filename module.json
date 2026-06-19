@@ -2,23 +2,26 @@
   "id": "lovemaps-phare-sans-lumiere",
   "title": "Le Phare sans Lumière – The Lightless Beacon",
   "description": "<p>Module FoundryVTT pour le scénario <strong>Le Phare sans Lumière</strong> (The Lightless Beacon) pour L'Appel de Cthulhu. Inclut les cartes de scènes avec variantes lumière/obscurité pour le rez-de-chaussée, le premier étage et le phare, ainsi que les tuiles d'événements.</p>",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "compatibility": {
     "minimum": "12",
-    "maximum": "13",
-    "verified": "13"
+    "verified": "14"
   },
-  "author": "Lovemaps",
+  "authors": [
+    {
+      "name": "Lovemaps",
+      "url": "https://www.patreon.com/lovemaps_cthulhu"
+    }
+  ],
   "packs": [
     {
       "name": "maps",
       "label": "The Lightless Beacon",
-      "path": "/packs/lovemaps-maps.db",
-      "entity": "Scene",
+      "path": "packs/lovemaps-maps",
       "type": "Scene"
     }
   ],
   "url": "https://github.com/tomjdr4-hub/phare_sans_lumiere",
   "manifest": "https://raw.githubusercontent.com/tomjdr4-hub/phare_sans_lumiere/main/module.json",
-  "download": "https://github.com/tomjdr4-hub/phare_sans_lumiere/releases/download/v1.0.0/phare_sans_lumiere.zip"
+  "download": "https://github.com/tomjdr4-hub/phare_sans_lumiere/releases/download/v1.1.0/phare_sans_lumiere.zip"
 }
